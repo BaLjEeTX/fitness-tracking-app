@@ -27,33 +27,33 @@ The Fitness Tracker Application is a React-based web application designed to hel
 
 ## Screenshots
 
-![Fitness Tracker Overview](./Screenshots/FTHOME.png)
+![Fitness Tracker Overview](./Screenshots/screen_shot.png)
 
 ## Installation
 
 1. Clone the repository:
 
-    ```bash
-    git clone https://github.com/minnukota381/Fitness-Tracking-App-UI-React.git
-    ```
+   ```bash
+   git clone https://github.com/minnukota381/Fitness-Tracking-App-UI-React.git
+   ```
 
 2. Navigate to the project directory:
 
-    ```bash
-    cd Fitness-Tracking-App-UI-React
-    ```
+   ```bash
+   cd Fitness-Tracking-App-UI-React
+   ```
 
 3. Install the dependencies:
 
-    ```bash
-    npm install
-    ```
+   ```bash
+   npm install
+   ```
 
 4. Start the development server:
 
-    ```bash
-    npm start
-    ```
+   ```bash
+   npm start
+   ```
 
 ## Usage
 
